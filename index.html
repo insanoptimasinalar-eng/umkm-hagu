@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAGU Coffee & Space - Cafe Aesthetic di Bogor</title>
+    <meta name="description" content="HAGU Coffee & Space Bogor - 1,193 ulasan Google, rating 4.7. Cafe aesthetic dengan suasana cozy.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #2C2C2C; --accent: #E8D4A8; --gold: #C9A96E; --light: #FAFAFA; --white: #FFFFFF; }
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: var(--primary); background: var(--light); }
+        header { background: var(--white); padding: 1rem 2rem; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+        .logo span { color: var(--gold); }
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=1200') center/cover; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 2rem; margin-top: 60px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .rating-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: white; color: var(--primary); padding: 0.8rem 1.5rem; border-radius: 50px; font-weight: bold; }
+        .section { padding: 5rem 2rem; max-width: 1000px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 2rem; color: var(--primary); }
+        .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
+        .stat { background: white; padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .stat h3 { font-size: 2rem; color: var(--gold); }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+        .menu-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .menu-img { height: 120px; background: var(--primary); display: flex; align-items: center; justify-content: center; color: white; font-size: 2.5rem; }
+        .menu-content { padding: 1.5rem; }
+        .price { font-size: 1.2rem; font-weight: bold; color: var(--gold); }
+        .location-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .location-header { background: var(--primary); color: white; padding: 1.5rem; }
+        .location-body { padding: 1.5rem; }
+        .cta { background: var(--primary); color: white; padding: 4rem 2rem; text-align: center; }
+        .btn { display: inline-block; padding: 1rem 2rem; background: var(--gold); color: var(--primary); text-decoration: none; border-radius: 50px; font-weight: bold; margin: 0.5rem; }
+        footer { background: var(--primary); color: white; padding: 2rem; text-align: center; }
+        @media (max-width: 768px) { .stats { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">✨ HAGU <span>Space</span></div>
+        </nav>
+    </header>
+    <section class="hero">
+        <div>
+            <h1>HAGU Coffee & Space</h1>
+            <p>Cafe Aesthetic & Cozy di Bogor</p>
+            <br>
+            <div class="rating-badge">⭐⭐⭐⭐⭐ 4.7 (1,193 ulasan)</div>
+        </div>
+    </section>
+    <section class="section">
+        <h2 class="section-title">Tentang HAGU</h2>
+        <div class="stats">
+            <div class="stat"><h3>1,193</h3><p>Ulasan</p></div>
+            <div class="stat"><h3>4.7</h3><p>Rating</p></div>
+            <div class="stat"><h3>25-50K</h3><p>Harga/pax</p></div>
+        </div>
+    </section>
+    <section class="section">
+        <h2 class="section-title">Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-card"><div class="menu-img">☕</div><div class="menu-content"><h3>Kopi Susu</h3><div class="price">Rp 25.000</div></div></div>
+            <div class="menu-card"><div class="menu-img">🧋</div><div class="menu-content"><h3>Es Kopi Susu</h3><div class="price">Rp 28.000</div></div></div>
+            <div class="menu-card"><div class="menu-img">🍵</div><div class="menu-content"><h3>Matcha Latte</h3><div class="price">Rp 32.000</div></div></div>
+        </div>
+    </section>
+    <section class="section">
+        <h2 class="section-title">Lokasi</h2>
+        <div class="location-card">
+            <div class="location-header"><h3>📍 HAGU Coffee & Space</h3></div>
+            <div class="location-body">
+                <p><strong>Alamat:</strong> Jl. Sancang No.22 A RT 003/007, Babakan, Bogor Tengah</p>
+                <p><strong>Telepon:</strong> 0818-990-012</p>
+                <p><strong>Instagram:</strong> @hagu.space</p>
+            </div>
+        </div>
+    </section>
+    <section class="cta">
+        <h2>Kunjangi HAGU Sekarang!</h2>
+        <a href="tel:0818990012" class="btn">📞 Hubungi</a>
+    </section>
+    <footer><p>&copy; 2026 HAGU Coffee & Space</p></footer>
+</body>
+</html>
